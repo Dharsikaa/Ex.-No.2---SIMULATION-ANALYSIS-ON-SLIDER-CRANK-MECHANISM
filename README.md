@@ -32,7 +32,9 @@ Vb=-88.76 mm/s
 ω3=0.43rad/s
 
 ## Output
+<img width="1080" height="706" alt="1" src="https://github.com/user-attachments/assets/9f3f252f-bbc2-4159-bae6-7df4bdeb9660" />
 
+<img width="1080" height="370" alt="2" src="https://github.com/user-attachments/assets/61898994-594b-4c65-8d57-47a52e883c03" />
 
 ### Name:Dharsika.R
 ### Register Number: 26017563
